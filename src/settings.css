@@ -1,0 +1,422 @@
+.setup {
+  container: setup / inline-size;
+  width: 100%;
+  min-width: 0;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.setup [hidden] {
+  display: none !important;
+}
+.setup fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.setup-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(138px, 100%), 1fr));
+  gap: 4px;
+  padding: 5px;
+  margin-bottom: 24px;
+  background: #f1f5f4;
+  border-radius: 16px;
+}
+.setup-nav button {
+  min-height: 48px;
+  padding: 6px 8px;
+  border-radius: 12px;
+  font-size: 0.94rem;
+  color: var(--muted);
+  font-weight: 650;
+}
+.setup-nav button[aria-pressed='true'] {
+  background: #fff;
+  color: var(--teal);
+  font-weight: 750;
+  box-shadow: 0 2px 6px #22354512;
+}
+.setup-heading {
+  margin-bottom: 20px;
+}
+.setup-heading h3 {
+  font-size: 1.22rem;
+  margin-bottom: 6px;
+}
+.setup small:not(.survey-editor *) {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.setup-heading p,
+.setup-item p,
+.setup-groups p {
+  color: var(--muted);
+}
+.setup-form,
+.setup-form > fieldset,
+.setup-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  align-content: start;
+}
+.setup-form label {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+.setup-form :is(input, textarea, select) {
+  font-size: 1rem;
+  font-weight: 450;
+  max-width: 100%;
+}
+.setup-form :is(input, textarea, select):disabled {
+  background: var(--bg);
+  color: var(--muted);
+}
+.setup-grid,
+.setup-pair {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.setup-grid:empty {
+  display: none;
+}
+.setup-block,
+.setup-detail {
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: white;
+  padding: clamp(14px, 2.5cqw, 24px);
+  min-width: 0;
+}
+.setup-block {
+  gap: 14px;
+}
+.setup-order {
+  color: var(--teal);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 750;
+}
+.setup-order span {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.setup-row,
+.setup-groups,
+.setup-tools,
+.setup-save,
+.setup-date,
+.setup-option,
+.setup-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.setup-row {
+  justify-content: space-between;
+}
+.setup-groups {
+  gap: 18px;
+}
+.setup-groups label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+.setup-groups input {
+  flex: 0 0 96px;
+  max-width: 96px;
+}
+.setup-groups p {
+  font-size: 0.92rem;
+  flex: 1 1 270px;
+}
+.setup-error,
+.setup-info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border-radius: 12px;
+  background: var(--mint);
+  color: var(--teal);
+  font-size: 0.94rem;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+.setup-error {
+  color: var(--red);
+  background: #fff5ef;
+}
+.setup-save .setup-error {
+  width: 100%;
+  margin: 0;
+}
+.setup-save {
+  justify-content: flex-end;
+}
+.setup-save span {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: var(--teal);
+  margin-right: auto;
+}
+.setup-save span:empty {
+  display: none;
+}
+.setup :is(.setup-form, .setup-item) button {
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: white;
+  font-weight: 650;
+  padding: 8px 14px;
+  font-size: 0.94rem;
+}
+.setup :is(.setup-tools, .setup-date) button[title],
+.setup .setup-remove[aria-label] {
+  flex-shrink: 0;
+  min-width: 48px;
+  padding: 0;
+  color: var(--muted);
+}
+.setup .setup-form button.setup-primary {
+  color: #fff;
+  background: var(--teal);
+  border-color: var(--teal);
+}
+.setup .setup-form button.setup-add {
+  width: 100%;
+  border-style: dashed;
+  border-color: #72b2a8;
+  color: var(--teal);
+  background: #f7fcfa;
+}
+.setup-dates {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.setup-dates strong {
+  font-size: 0.94rem;
+}
+.setup-dates > p {
+  margin: 0;
+}
+.setup .setup-dates .setup-row button {
+  font-size: 0.9rem;
+  color: var(--teal);
+  gap: 4px;
+}
+.setup-date input {
+  flex: 1 1 146px;
+}
+.setup-agenda {
+  display: grid;
+  grid-template-columns: minmax(230px, 1fr) minmax(0, 2.5fr);
+  gap: 20px;
+  align-items: start;
+}
+.setup-index {
+  display: grid;
+  gap: 4px;
+}
+.setup-index button {
+  min-height: 48px;
+  justify-content: space-between;
+  text-align: left;
+  font-weight: 650;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+.setup-index small {
+  flex-shrink: 0;
+}
+.setup-index button[aria-pressed='true'],
+.setup .setup-chips button[aria-pressed='true'] {
+  background: var(--mint);
+  color: var(--teal);
+  border-color: var(--teal);
+}
+.setup-agenda > select {
+  display: none;
+}
+.setup-item {
+  margin-bottom: 18px;
+}
+.setup-item h4 {
+  font-size: 1.12rem;
+}
+.setup-item p {
+  margin-top: 6px;
+}
+.setup-option {
+  flex-wrap: nowrap;
+}
+.setup-option input {
+  flex: 1 1 auto;
+}
+.setup-option .setup-tools {
+  flex-wrap: nowrap;
+}
+.setup-chips button[aria-pressed='true']:disabled {
+  opacity: 1;
+}
+.setup-votes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.setup-votes span {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: var(--bg);
+}
+.setup-votes b {
+  color: var(--teal);
+}
+.setup-form details {
+  border-radius: 12px;
+  background: var(--bg);
+  padding: 0 14px;
+}
+.setup-form summary {
+  cursor: pointer;
+  padding: 12px 0;
+  min-height: 48px;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.setup-form details p {
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.setup-form .setup-share {
+  display: flex;
+  padding: 16px;
+  border-radius: 12px;
+  gap: 12px;
+  align-items: center;
+  background: var(--bg);
+  cursor: pointer;
+}
+.setup-share input {
+  margin: 0;
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+.setup-share small {
+  display: block;
+  margin-top: 4px;
+}
+.setup-share:has(:checked) {
+  background: var(--mint);
+  color: var(--teal);
+}
+@media (hover: hover) {
+  .setup button:not(.btn):not(:disabled):not([aria-pressed='true']):hover {
+    background: #f0faf7;
+    color: var(--teal);
+  }
+  .setup .setup-form button.setup-primary:not(:disabled):hover {
+    background: #00655d;
+    color: #fff;
+  }
+  .setup .setup-form button.setup-remove:not(:disabled):hover {
+    background: #fff5ef;
+    color: var(--red);
+  }
+}
+@container setup (max-width: 860px) {
+  .setup-nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .setup-nav:has(:first-child:nth-last-child(2)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .setup-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .setup-agenda {
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .setup-index {
+    display: none;
+  }
+  .setup-agenda > select {
+    display: block;
+  }
+}
+@container setup (max-width: 520px) {
+  .setup-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 18px;
+  }
+  .setup-nav button {
+    font-size: 0.86rem;
+    line-height: 1.3;
+    gap: 6px;
+    padding: 4px;
+  }
+  .setup-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .setup-option {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .setup-option .setup-tools {
+    justify-self: end;
+  }
+  .setup-row,
+  .setup-save {
+    gap: 10px;
+  }
+  .setup-save span:not(:empty) {
+    width: 100%;
+  }
+  .setup-date:has(input:nth-of-type(2)) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 48px;
+  }
+  .setup-date:has(input:nth-of-type(2)) span {
+    grid-area: 2 / 1;
+    justify-self: center;
+    line-height: 1;
+  }
+  .setup-date:has(input:nth-of-type(2)) input {
+    grid-column: 1;
+  }
+  .setup-date:has(input:nth-of-type(2)) button {
+    grid-area: 1 / 2 / 4 / 3;
+  }
+  .setup-date:not(:has(button)) input[type='date'] {
+    grid-column: 1 / -1;
+  }
+}
+@container setup (max-width: 290px) {
+  .setup-nav button svg {
+    display: none;
+  }
+  .setup .setup-save button {
+    width: 100%;
+  }
+}

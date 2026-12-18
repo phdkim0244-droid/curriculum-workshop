@@ -1,0 +1,225 @@
+.projection {
+  container-type: inline-size;
+  width: 100%;
+  background: linear-gradient(130deg, #fffcf6, #f0f9f6);
+  line-height: 1.42;
+}
+.projector {
+  font-size: 2.2cqw;
+  padding: 1.4cqw 3.6cqw 1cqw;
+  min-height: 100dvh;
+}
+.preview {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.preview .projector {
+  min-height: 56.25cqw;
+}
+.projector header,
+.projector header > span,
+.proj-step,
+.proj-stats span,
+.proj-welcome > div {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.projector header {
+  justify-content: space-between;
+  padding-bottom: 1cqw;
+  border-bottom: 1px solid #d6e3df;
+  font-weight: 800;
+}
+.projector header img {
+  width: 3.3cqw;
+  height: 3.3cqw;
+}
+.projector .mode-badge {
+  font-size: 1em;
+}
+.projector main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23cqw;
+  gap: 3.5cqw;
+  margin-top: 1.5cqw;
+}
+.projector.waiting main {
+  grid-template-columns: minmax(0, 1fr) 31cqw;
+}
+.proj-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1cqw;
+  justify-content: flex-start;
+}
+.proj-step {
+  font-weight: 700;
+  color: var(--teal);
+  flex-wrap: wrap;
+}
+.proj-step > span:first-child {
+  background: var(--mint);
+  border-radius: 0.5em;
+  padding: 0.14em 0.52em;
+}
+.proj-step > span:last-child {
+  color: var(--muted);
+  font-weight: 500;
+}
+.proj-step > span:last-child:before {
+  content: '· ';
+  margin-right: 0.4em;
+}
+.proj-main h1 {
+  font-size: 3.28cqw;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.waiting .proj-main h1 {
+  font-size: 3.9cqw;
+  line-height: 1.36;
+}
+.proj-welcome {
+  display: grid;
+  gap: 1.6cqw;
+  margin-top: 0.6cqw;
+}
+.proj-welcome > div {
+  color: var(--teal);
+  font-weight: 700;
+}
+.proj-welcome > div strong {
+  font-size: 4cqw;
+  letter-spacing: 0.08em;
+  font-family: system-ui, sans-serif;
+}
+.proj-welcome p:last-child {
+  font-size: 2.2cqw;
+  color: var(--muted);
+  word-break: break-all;
+}
+.projector main aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35cqw;
+}
+.proj-stats,
+.proj-qr {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 1.7cqw;
+  text-align: center;
+}
+.proj-stats {
+  display: flex;
+  flex-direction: column;
+  padding: 1cqw 1.4cqw;
+}
+.proj-stats > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7cqw 0;
+  gap: 1cqw;
+}
+.proj-stats > div + div {
+  border-top: 1px solid var(--line);
+}
+.proj-stats span {
+  font-size: 2.2cqw;
+  color: var(--muted);
+  gap: 0.35em;
+}
+.proj-stats b {
+  font-size: 2.55cqw;
+}
+.proj-stats span svg,
+.proj-welcome svg {
+  width: 1em;
+  height: 1em;
+}
+.proj-stats > div:last-child b {
+  color: var(--teal);
+}
+.proj-qr {
+  overflow: hidden;
+  color: var(--teal);
+  font-size: 2.4cqw;
+  padding: 0.7cqw;
+}
+.proj-qr svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.proj-qr:empty {
+  display: none;
+}
+.proj-count {
+  padding: 1em;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 1em;
+}
+.proj-count b {
+  color: var(--teal);
+  font-size: 1.3em;
+}
+.projector .display-panel,
+.projector .display-empty {
+  padding: 0.72em;
+  gap: 0.36em;
+  font-size: 2.2cqw;
+}
+.projector .proposal-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(25cqw, 100%), 1fr));
+}
+.projector .display-notes {
+  grid-template-columns: 1fr;
+}
+.projector .work-pages {
+  gap: 1.2cqw;
+}
+.projector .btn.icon {
+  width: 1.75em;
+  min-height: 1.75em;
+  height: 1.75em;
+  border-radius: 0.4em;
+}
+.projector .btn.icon svg {
+  width: 1em;
+  height: 1em;
+}
+.projector .word-cloud small {
+  font-size: 2.2cqw;
+}
+@container (width < 420px) {
+  .projection:not(.preview) .projector {
+    font-size: 18px;
+  }
+  .projection:not(.preview) .projector main {
+    grid-template-columns: 1fr;
+  }
+  .projection:not(.preview) .proj-qr {
+    max-width: 65vw;
+    margin: auto;
+  }
+}
+.projector .proj-main h1 {
+  overflow-wrap: anywhere;
+}
+.host-preview .work-pager button {
+  min-height: 40px;
+  width: 40px;
+}
+.host-preview .work-pager {
+  font-size: 16px;
+}
+@media (max-width: 700px) {
+  .host-preview .work-pager button {
+    min-height: 48px;
+    width: 48px;
+  }
+}

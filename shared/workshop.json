@@ -1,0 +1,25 @@
+{
+  "title":"강진중앙교육 2027",
+  "school":"강진중앙초등학교",
+  "timezone":"Asia/Seoul",
+  "date":"2026-12-21",
+  "groups":7,
+  "survey":[],
+  "currentVision":"",
+  "calendarProposals":[],
+  "stages":[
+    {"id":"survey","start":"15:00","end":"15:20","title":"2026 교육과정 운영 및 설문 결과","question":"설문에서 내년 교육계획에 꼭 반영하고 싶은 의견은 무엇인가요?","tools":["slides","note"]},
+    {"id":"research","start":"15:20","end":"15:40","title":"연구학교 성과와 내년 수업","question":"학생의 배움이 달라진 장면을 떠올려 보세요. 내년에도 이어가거나 바꾸고 싶은 수업 방법은 무엇인가요?","tools":["board","group"],"categories":["이어가기","빼기","바꾸기","더하기"]},
+    {"id":"vision","start":"15:40","end":"16:00","title":"2027 교육비전과 교육목표","question":"우리 아이들이 어떤 사람으로 자라길 바라시나요? 핵심 낱말 하나를 적어 주세요.","tools":["words","group","poll"],"sentence":"우리는 ___하는 학생을 기르기 위해 수업에서 ___을 실천합니다."},
+    {"id":"calendar","start":"16:00","end":"16:30","title":"2027 학사일정과 주요 교육활동","question":"아이들의 배움과 학교 여건을 함께 고려할 때 어떤 방안이 좋을까요?","tools":["compare","poll","decision"]}
+  ],
+  "polls":[
+    {"stage":"vision","id":"priority","title":"교육목표에 우선 반영할 낱말을 최대 3개 골라 주세요.","max":3,"options":[],"source":"selectedWords"},
+    {"stage":"calendar","id":"dates","title":"재량휴업일과 방학을 포함한 학사일정 중 어느 안을 선호하시나요?","max":1,"options":[],"source":"calendarProposals"},
+    {"stage":"calendar","id":"sports","title":"다랑한마당을 어떻게 운영하면 좋을까요?","max":1,"options":["전교생·학부모 참여","학년군별 운영","전교생 학생 중심 운영","기타"]},
+    {"stage":"calendar","id":"arts","title":"다랑예술제의 발표 단위를 어떻게 정할까요?","max":1,"options":["전교 단위","학년 단위","학급 단위","기타"]},
+    {"stage":"calendar","id":"trip","title":"체험학습을 계획할 때 무엇을 먼저 정할까요?","max":1,"options":["1~6학년 연계 주제","학년군별 공통 주제","학년별 자율 선정","기타"]},
+    {"stage":"calendar","id":"awards","title":"학교장 시상 교내 대회 운영 방향을 골라 주세요.","max":1,"options":["현행 유지","일부 대회 선별","발표·공유 활동으로 전환","폐지","기타"]}
+  ],
+  "optionalDay":{"enabled":false,"date":"2026-12-22","agenda":[["15:00","15:30","학교자율시간 편성 방향"],["15:30","16:10","우리 지역 생태환경 지킴이 컨설팅"],["16:10","16:30","교과교육연구회 수업 연구 및 공개수업 협의"]]}
+}

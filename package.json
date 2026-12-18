@@ -1,0 +1,47 @@
+{
+  "name": "curriculum-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "db": "node scripts/local.mjs db",
+    "dev": "npm run build && npm start",
+    "setup": "node scripts/setup.mjs && npm run db",
+    "room": "node --env-file=.dev.vars scripts/room.mjs",
+    "test:api": "node --test tests/api.mjs",
+    "test:browser": "node --env-file=.dev.vars tests/browser.mjs",
+    "deploy": "npm run typecheck && npm run build && wrangler deploy",
+    "test": "node --import tsx --test tests/*.test.ts && npm run test:api",
+    "test:host": "node --env-file=.dev.vars tests/host.mjs",
+    "test:e2e": "npm run test:browser && npm run test:host",
+    "start": "node scripts/local.mjs dev"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^24.19.5",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "jsqr": "^1.4.0",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^7.3.8",
+    "wrangler": "^4.176.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

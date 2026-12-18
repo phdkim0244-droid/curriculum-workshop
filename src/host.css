@@ -1,0 +1,528 @@
+.host {
+  --line: #dbe4e6;
+  font-size: 15px;
+}
+.host-nav {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.host-nav > div,
+.host-room,
+.room-manager {
+  margin: auto;
+  width: min(1440px, 94%);
+}
+.host-nav > div,
+.host-flex,
+.host-actions,
+.host-tabs,
+.host-filter,
+.host-agenda section > button,
+.host h2,
+.room-link,
+.host-title a,
+.host-toolbar span,
+.manager-mode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.host-nav > div {
+  min-height: 70px;
+}
+.host-nav > div > span {
+  background: var(--mint);
+  color: var(--teal);
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 14px;
+}
+.host-nav button {
+  margin-left: auto;
+  min-height: 48px;
+  color: var(--muted);
+}
+.host-login h1 {
+  font-size: 28px;
+}
+.host-symbol {
+  color: var(--teal);
+  background: var(--mint);
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  width: 52px;
+  height: 52px;
+}
+.room-manager {
+  max-width: 1050px;
+  margin: 5vh auto;
+}
+.room-intro p {
+  margin-top: 8px;
+  font-size: 17px;
+}
+.manager-columns {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 22px;
+  margin-top: 32px;
+  align-items: start;
+}
+.manager-columns .card {
+  padding: 26px;
+}
+.manager-columns h2,
+.manager-mode {
+  margin-bottom: 14px;
+}
+.room-link {
+  padding: 19px 0;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+  font-size: 18px;
+}
+.room-link p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 6px;
+}
+.room-link:hover {
+  color: var(--teal);
+}
+.manager-mode {
+  background: var(--bg);
+  padding: 5px;
+  gap: 0;
+  border-radius: 14px;
+}
+.manager-mode button {
+  min-height: 48px;
+  flex: 1;
+  font-weight: bold;
+}
+.manager-mode button svg {
+  width: 18px;
+}
+.manager-mode [aria-pressed='true'] {
+  background: #fff;
+  color: var(--teal);
+  border-radius: 11px;
+  box-shadow: var(--shadow);
+}
+.manager-columns form,
+.manager-columns label,
+.host-erase {
+  display: grid;
+  gap: 18px;
+}
+.manager-columns label {
+  gap: 7px;
+  font-weight: 700;
+}
+.manager-columns small {
+  color: var(--muted);
+  font-weight: 500;
+}
+.manager-columns input,
+.manager-columns select {
+  font-weight: 400;
+  font-size: 16px;
+  max-width: 100%;
+}
+.host-flex {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.host-title {
+  margin: 24px 0 12px;
+}
+.host-title a {
+  width: fit-content;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 0;
+}
+.host-title h1 {
+  font-size: 26px;
+}
+.host-title h1 .mode-badge {
+  vertical-align: middle;
+  font-size: 15px;
+}
+.host-title .connected {
+  margin-right: 8px;
+}
+.host-actions {
+  flex-wrap: wrap;
+}
+.host-tabs {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+  gap: 24px;
+}
+.host-tabs button {
+  min-height: 56px;
+  font-weight: bold;
+  font-size: 17px;
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+}
+.host-tabs button[aria-pressed='true'] {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+.host-columns,
+.host-below {
+  display: grid;
+  align-items: start;
+  gap: 16px;
+  grid-template-columns: clamp(220px, 20%, 285px) minmax(0, 1fr) clamp(215px, 18%, 268px);
+}
+.host-columns > .card,
+.host-below .card {
+  padding: 20px;
+  min-width: 0;
+}
+.host h2 {
+  font-size: 19px;
+}
+.host-agenda section {
+  margin-top: 12px;
+}
+.host-agenda section > button {
+  align-items: flex-start;
+  min-height: 52px;
+  width: 100%;
+  text-align: left;
+  font-weight: 700;
+  line-height: 1.45;
+  justify-content: flex-start;
+}
+.host-agenda section > button b {
+  font-family: system-ui;
+  background: #f0f3f4;
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--muted);
+}
+.host-agenda section > button.now b {
+  background: var(--teal);
+  color: #fff;
+}
+.host-agenda section > button.now,
+.host-agenda button:hover {
+  color: var(--teal);
+}
+.host-agenda small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0;
+}
+.host-agenda section > div {
+  margin-top: 7px;
+}
+.host-agenda section > div button {
+  display: flex;
+  width: 100%;
+  padding: 8px 10px;
+  min-height: 40px;
+  text-align: left;
+  justify-content: space-between;
+  border-radius: 9px;
+}
+.host-agenda section > div button.active {
+  opacity: 1;
+  background: var(--mint);
+  color: var(--teal);
+  font-weight: bold;
+}
+.host-preview {
+  display: grid;
+  gap: 16px;
+}
+.host-preview > .host-flex:first-child > span {
+  color: var(--teal);
+  font-weight: 700;
+}
+.host-preview > .projection {
+  max-height: 58vh;
+  overflow: auto;
+}
+.host-toolbar {
+  justify-content: flex-start;
+}
+.host-toolbar span {
+  margin-right: auto;
+  font-weight: 700;
+}
+.host-controls {
+  display: grid;
+  gap: 10px;
+}
+.host-timer {
+  display: grid;
+  text-align: center;
+  gap: 7px;
+  padding: 3px 0 9px;
+}
+.host-timer .work-timer {
+  font-size: 36px;
+  line-height: 1.2;
+}
+.host-timer .host-actions {
+  justify-content: center;
+  gap: 6px;
+}
+.host-hint {
+  font-weight: bold;
+  color: var(--teal);
+  min-height: 36px;
+}
+.host-below {
+  grid-template-columns: 1fr 1fr;
+  margin: 16px 0;
+}
+.host-left {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.host-group-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 6px;
+}
+.host-group-grid div {
+  background: #f4f6f7;
+  border-radius: 10px;
+  display: grid;
+  gap: 5px;
+  text-align: center;
+  padding: 10px 3px;
+  color: var(--muted);
+}
+.host-group-grid span {
+  font-size: 14px;
+}
+.host-group-grid .submitted {
+  color: var(--teal);
+  background: var(--mint);
+}
+.host-status,
+.host-files,
+.host-review {
+  display: grid;
+  gap: 13px;
+}
+.host-status b {
+  color: var(--teal);
+}
+.host-status summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-weight: bold;
+  padding: 10px 0;
+}
+.host-status .host-actions,
+.host-review article .host-actions {
+  margin-top: 10px;
+}
+.host-review select {
+  width: auto;
+  max-width: 65%;
+  font-size: 15px;
+}
+.host-filter button {
+  padding: 8px 13px;
+  border-radius: 10px;
+  font-weight: 700;
+  min-height: 40px;
+}
+.host-filter [aria-pressed='true'] {
+  color: var(--teal);
+  background: var(--mint);
+}
+.host-review article {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.host-review article strong {
+  color: var(--teal);
+}
+.host-review article p {
+  white-space: pre-line;
+  margin: 7px 0;
+}
+.host-empty {
+  display: grid;
+  place-items: center;
+  gap: 12px;
+  color: var(--muted);
+  background: var(--bg);
+  text-align: center;
+  border-radius: 14px;
+  padding: 32px 12px;
+}
+.host-delete {
+  display: flex;
+  margin: 0 0 36px auto;
+  color: var(--red);
+  min-height: 48px;
+}
+.host-alert,
+.host-toast {
+  position: sticky;
+  top: 12px;
+  z-index: 3;
+  padding: 12px 16px;
+  background: #ffefeb;
+  color: var(--red);
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 15px;
+  box-shadow: var(--shadow);
+}
+.host-toast {
+  background: var(--ink);
+  color: white;
+}
+.host-qr {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+.host-qr h2 {
+  color: var(--teal);
+  letter-spacing: 0.12em;
+  font-size: 32px;
+}
+.host-qr a {
+  text-decoration: underline;
+  color: var(--teal);
+}
+.host-qr svg {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 1100px) {
+  .host-columns > .card,
+  .host-below .card {
+    padding: 14px;
+  }
+  .host-columns {
+    gap: 10px;
+    grid-template-columns: 190px minmax(0, 1fr) 200px;
+  }
+}
+@media (max-width: 900px) {
+  .host-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+  .host-preview {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  .manager-columns,
+  .host-below {
+    grid-template-columns: 1fr;
+  }
+  .room-manager {
+    max-width: 680px;
+  }
+  .host-filter {
+    gap: 3px;
+  }
+  .host-filter button {
+    padding: 8px;
+  }
+  .host {
+    font-size: 16px;
+  }
+  .host-agenda section > div button,
+  .host-filter button {
+    min-height: 48px;
+  }
+}
+@media (max-width: 550px) {
+  .host-columns {
+    grid-template-columns: 1fr;
+  }
+  .host-controls {
+    grid-row: 2;
+    grid-template-columns: 1fr 1fr;
+  }
+  .host-controls h2,
+  .host-controls .host-timer,
+  .host-controls p {
+    grid-column: 1/-1;
+  }
+  .host-timer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .host-timer .work-timer {
+    font-size: 29px;
+  }
+  .host-below,
+  .host-left {
+    gap: 12px;
+  }
+  .host-nav > div > span {
+    display: none;
+  }
+  .host-nav button {
+    font-size: 14px;
+  }
+  .host-title .connected {
+    width: 100%;
+  }
+  .host-title .btn,
+  .host-toolbar .btn {
+    flex: 1;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .host-title .btn.primary {
+    flex: 1.55;
+  }
+  .host-title > .host-actions,
+  .host-toolbar span {
+    width: 100%;
+  }
+  .host-tabs {
+    gap: 18px;
+  }
+  .host-tabs button {
+    font-size: 16px;
+  }
+  .host-nav > div {
+    min-height: 58px;
+  }
+  .host-group-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .manager-columns .card {
+    padding: 18px;
+  }
+  .manager-columns form,
+  .manager-columns label {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .host-review select {
+    max-width: 58%;
+  }
+}
